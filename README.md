@@ -7,7 +7,6 @@ Este repositorio contiene el código desarrollado durante el curso **"Construye 
 * **Persistencia:** Spring Data JPA, Hibernate, MySQL, PostgreSQL
 * **Seguridad:** Spring Security + JWT (JSON Web Tokens)
 * **Frontend:** Integraciones con Angular y React
-* **Despliegue:** AWS EC2, Docker
 * **Herramientas de Construcción:** Maven
 
 ## 📂 Estructura del Proyecto
@@ -25,4 +24,3 @@ En este curso he profundizado en conceptos avanzados que demuestran mi capacidad
 1.  **Arquitectura Limpia:** Uso de capas (Controller, Service, Repository, DTO).
 2.  **Manejo de Excepciones:** Centralización de errores con `@RestControllerAdvice`.
 3.  **Seguridad Avanzada:** Configuración de CORS para clientes frontend y manejo de roles.
-4.  **Despliegue en la Nube:** Configuración de instancias en Amazon Web Services (EC2).
