@@ -1,0 +1,4 @@
+proyecto para ver interceptores de HTTP , se puede usar para editar algo antes de que llegue al controlador 
+o despues de que salga , parecido al middelware de js 
+
+modulo 6

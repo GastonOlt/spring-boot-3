@@ -1,0 +1,19 @@
+# Ignorar carpetas de compilación de Java/Spring
+**/target/
+**/.mvn/
+
+# Ignorar configuraciones de IDEs
+**/.idea/
+**/.vscode/
+*.iml
+
+# Ignorar carpetas de Frontend (Node)
+**/node_modules/
+**/dist/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+
+application.properties

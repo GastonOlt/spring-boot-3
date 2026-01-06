@@ -1,0 +1,7 @@
+modulo 9 = JPA , hibernate 
+JPA es una especificacion dice lo que hay que hacer , pero no hace
+hibernate implementacion de JPA , es un ORM , permite comunicarse a bases de datos atravez de codigo java 
+Spring data modulo que contiene Spring data JPA
+Spring Data JPA usa a hibernate por debajo 
+
+nomenclatura JPQL , 

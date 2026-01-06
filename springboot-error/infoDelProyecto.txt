@@ -1,0 +1,3 @@
+aplicacion para manejar los errores de solicitudes ej error 500 
+
+Seccion 5 

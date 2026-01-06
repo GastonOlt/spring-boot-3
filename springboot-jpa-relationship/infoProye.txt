@@ -1,0 +1,3 @@
+proyecto de jpa , centrado en las relaciones de la base de datos 
+
+en el ultimo video el 177 en la parte final muestra para ver mas info desde la pag de hibernate

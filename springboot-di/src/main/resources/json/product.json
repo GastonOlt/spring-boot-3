@@ -1,0 +1,21 @@
+[{
+    "id": 1,
+    "name": "Producto 1 ",
+    "price": 375
+},
+{
+    "id": 2,
+    "name": "Producto 2",
+    "price": 1187
+},
+{
+    "id": 3,
+    "name": "producto 3 R",
+    "price": 225
+},
+{
+    "id": 4,
+    "name": "Motherboard G",
+    "price": 612
+}
+]
